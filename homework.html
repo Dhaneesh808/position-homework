@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        .parent{
+            position: static;
+            text-align: center;
+            width: 100% ;
+            margin: 0%;
+            height: 310vh; 
+            background-color: yellow;
+            border:4px solid yellowgreen;            
+        }
+        .child{
+            position: static;
+            top: 10px;
+            width: 25%;
+            height: 300vh;
+            justify-self: center;
+            text-align: center;
+            border: 4px solid red;
+            background-color: cyan;
+        }        
+        .parent3{
+            position: static;
+            text-align: center;
+            width: 100% ;
+            margin: 0%;
+            height: 310vh; 
+            background-color: yellow;
+            border:4px solid yellowgreen;            
+        }
+        .child3{
+            position: relative;
+            top: 10px;
+            width: 25%;
+            height: 300vh;
+            justify-self: center;
+            text-align: center;
+            border: 4px solid red;
+            background-color: cyan;
+        }
+        .parent4{
+            position: relative;
+            text-align: center;
+            width: 100% ;
+            margin: 0%;
+            height: 310vh; 
+            background-color: yellow;
+            border:4px solid yellowgreen;            
+        }
+        .child4{
+            position: absolute;
+            top: 10px;
+            width: 25%;
+            height: 300vh;
+            justify-self: center;
+            text-align: center;
+            border: 4px solid red;
+            background-color: cyan;
+        }
+         .parent5{
+            position: static;
+            text-align: center;
+            width: 100% ;
+            margin: 0%;
+            height: 310vh; 
+            background-color: yellow;
+            border:4px solid yellowgreen;            
+        }
+        .child5{
+            position: sticky;
+            top: 10px;
+            width: 100%;
+            height: 20vh;
+            justify-self: center;
+            text-align: center;
+            border: 4px solid red;
+            background-color: cyan;
+        }
+        
+    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Static position</h1>
+    <div class="parent">
+        <h2>Parent div</h2>
+        <div class="child">
+            <h3>Child div</h3>
+        </div>
+    </div>    
+        <h1>RELTIVE position</h1>
+    <div class="parent3">
+        <h2>Parent div</h2>
+        <div class="child3">
+            <h3>Child div</h3>
+        </div>        
+        <h1>absolute position</h1>
+    <div class="parent4">
+        <h2>Parent div</h2>
+        <div class="child4">
+            <h3>Child div</h3>
+        </div>
+    </div>
+    <h1>sticky position</h1>
+    <div class="parent5">
+        <h2>Parent div</h2>
+        <div class="child5">
+            <h3>Child div</h3>
+            
+        </div>
+    </div>
+</body>
+</html>
